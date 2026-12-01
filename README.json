@@ -15,11 +15,11 @@
             "id": 1256905511,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T06:48:47Z",
+            "last_commit": "2026-12-01T18:56:05Z",
             "open_issues": 10,
             "owner": "orwa-mahmoud",
             "repo": "adapttable",
-            "stars": 73,
+            "stars": 74,
             "topics": [
               "ai-agents",
               "angular",
@@ -85,11 +85,11 @@
             "id": 722184017,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T13:25:36Z",
-            "open_issues": 23,
+            "last_commit": "2026-12-01T19:33:42Z",
+            "open_issues": 36,
             "owner": "assistant-ui",
             "repo": "assistant-ui",
-            "stars": 13486,
+            "stars": 13499,
             "topics": [
               "ai-chatbot",
               "base-ui",
@@ -117,7 +117,7 @@
             "id": 853906820,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:04:35Z",
+            "last_commit": "2026-12-01T14:42:31Z",
             "open_issues": 0,
             "owner": "ouestlabs",
             "repo": "audio-ui",
@@ -189,7 +189,7 @@
             "open_issues": 0,
             "owner": "F0Rextasy",
             "repo": "bigbullui",
-            "stars": 12,
+            "stars": 13,
             "topics": [
               "blocks",
               "cli",
@@ -276,7 +276,7 @@
             "open_issues": 3,
             "owner": "ephraimduncan",
             "repo": "blocks",
-            "stars": 1863,
+            "stars": 1864,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:25.832Z"
@@ -297,7 +297,7 @@
             "open_issues": 3,
             "owner": "charlietlamb",
             "repo": "calendar",
-            "stars": 577,
+            "stars": 578,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:25.832Z"
@@ -314,11 +314,11 @@
             "id": 1132314711,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T16:46:46Z",
+            "last_commit": "2026-11-30T19:04:04Z",
             "open_issues": 0,
             "owner": "vmnog",
             "repo": "calendarcn",
-            "stars": 164,
+            "stars": 166,
             "topics": [
               "calendar",
               "nextjs",
@@ -496,7 +496,7 @@
             "open_issues": 1,
             "owner": "harshjdhv",
             "repo": "componentry",
-            "stars": 673,
+            "stars": 675,
             "topics": [
               "components",
               "components-library",
@@ -593,7 +593,7 @@
             "open_issues": 8,
             "owner": "redpangilinan",
             "repo": "credenza",
-            "stars": 893,
+            "stars": 892,
             "topics": [
               "component",
               "drawer",
@@ -667,8 +667,8 @@
             "id": 892884163,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:07:19Z",
-            "open_issues": 37,
+            "last_commit": "2026-12-01T21:25:38Z",
+            "open_issues": 40,
             "owner": "sadmann7",
             "repo": "diceui",
             "stars": 2125,
@@ -1016,7 +1016,7 @@
             "open_issues": 3,
             "owner": "nyxb-ui",
             "repo": "ui",
-            "stars": 837,
+            "stars": 838,
             "topics": [
               "components",
               "framer-motion",
@@ -1291,7 +1291,7 @@
             "open_issues": 11,
             "owner": "keenthemes",
             "repo": "ktui",
-            "stars": 155,
+            "stars": 156,
             "topics": [
               "components",
               "javascript",
@@ -1369,7 +1369,7 @@
             "open_issues": 5,
             "owner": "arikchakma",
             "repo": "maily.to",
-            "stars": 4017,
+            "stars": 4019,
             "topics": [
               "email-editor",
               "nexjts",
@@ -1381,6 +1381,27 @@
             ]
           },
           "first_seen": "2026-08-28T15:37:25.832Z"
+        },
+        {
+          "node_type": "item",
+          "title": "manfromexistence-ui",
+          "description": "Components to build beautiful designs. Link 2024-12-27T12:56:05.000Z",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Beautifully crafted, accessible, and customizable components to accelerate your development. Open Source.",
+            "homepage": "https://manfromexistence-ui.vercel.app",
+            "id": 903780017,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2025-05-15T10:04:50Z",
+            "open_issues": 0,
+            "owner": "manfromexistence",
+            "repo": "ui",
+            "stars": 0,
+            "topics": []
+          },
+          "first_seen": "2026-12-01T21:53:15.500Z"
         },
         {
           "node_type": "item",
@@ -1424,7 +1445,7 @@
             "open_issues": 23,
             "owner": "Aslam97",
             "repo": "minimal-tiptap",
-            "stars": 1800,
+            "stars": 1801,
             "topics": [
               "minimal-tiptap",
               "tiptap-editor",
@@ -1502,7 +1523,7 @@
             "open_issues": 4,
             "owner": "ekmas",
             "repo": "neobrutalism-components",
-            "stars": 5676,
+            "stars": 5678,
             "topics": [
               "neobrutalism",
               "neobrutalism-components",
@@ -1784,11 +1805,11 @@
             "id": 225260962,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T14:15:50Z",
-            "open_issues": 23,
+            "last_commit": "2026-12-01T21:50:58Z",
+            "open_issues": 26,
             "owner": "udecode",
             "repo": "plate",
-            "stars": 16724,
+            "stars": 16726,
             "topics": [
               "ai",
               "mcp",
@@ -1958,7 +1979,7 @@
             "open_issues": 34,
             "owner": "shadcnblocks",
             "repo": "kibo",
-            "stars": 3994,
+            "stars": 3995,
             "topics": [
               "accessible",
               "components",
@@ -1987,7 +2008,7 @@
             "open_issues": 3,
             "owner": "baxy5",
             "repo": "scificn-ui",
-            "stars": 127,
+            "stars": 129,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:25.832Z"
@@ -2058,7 +2079,7 @@
             "open_issues": 31,
             "owner": "satnaing",
             "repo": "shadcn-admin",
-            "stars": 17035,
+            "stars": 17046,
             "topics": [
               "admin-dashboard",
               "admin-panel",
@@ -2085,7 +2106,7 @@
             "open_issues": 4,
             "owner": "marmelab",
             "repo": "shadcn-admin-kit",
-            "stars": 1162,
+            "stars": 1164,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:25.832Z"
@@ -2163,7 +2184,7 @@
             "open_issues": 8,
             "owner": "jakobhoeg",
             "repo": "shadcn-chat",
-            "stars": 1620,
+            "stars": 1621,
             "topics": [
               "cli",
               "nextjs",
@@ -2313,7 +2334,7 @@
             "open_issues": 1,
             "owner": "htmujahid",
             "repo": "shadcn-editor",
-            "stars": 1395,
+            "stars": 1397,
             "topics": [
               "editor",
               "lexical",
@@ -2500,7 +2521,7 @@
             "open_issues": 45,
             "owner": "sersavan",
             "repo": "shadcn-multi-select-component",
-            "stars": 2210,
+            "stars": 2209,
             "topics": [
               "multi-select",
               "multi-select-container",
@@ -2741,11 +2762,11 @@
             "id": 664669687,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T14:11:27Z",
+            "last_commit": "2026-12-01T17:31:09Z",
             "open_issues": 23,
             "owner": "sadmann7",
             "repo": "tablecn",
-            "stars": 6397,
+            "stars": 6396,
             "topics": [
               "data-grid",
               "data-table",
@@ -2810,7 +2831,7 @@
             "open_issues": 1,
             "owner": "NiazMorshed2007",
             "repo": "shadcn-tiptap",
-            "stars": 704,
+            "stars": 705,
             "topics": [
               "editor",
               "prosemirror",
@@ -2895,7 +2916,7 @@
             "open_issues": 6,
             "owner": "salimi-my",
             "repo": "shadcn-ui-sidebar",
-            "stars": 1796,
+            "stars": 1797,
             "topics": [
               "admin-panel",
               "dashboard",
@@ -2970,7 +2991,7 @@
             "open_issues": 7,
             "owner": "arihantcodes",
             "repo": "spectrum-ui",
-            "stars": 1558,
+            "stars": 1561,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:25.832Z"
@@ -3020,11 +3041,11 @@
             "id": 1203405919,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T05:34:42Z",
+            "last_commit": "2026-12-01T00:30:30Z",
             "open_issues": 27,
             "owner": "bitjaru",
             "repo": "styleseed",
-            "stars": 1073,
+            "stars": 1077,
             "topics": [
               "agent-skills",
               "ai-coding",
@@ -3137,7 +3158,7 @@
             "open_issues": 7,
             "owner": "openstatusHQ",
             "repo": "time-picker",
-            "stars": 864,
+            "stars": 865,
             "topics": [
               "nextjs",
               "react",
@@ -3240,7 +3261,7 @@
             "open_issues": 27,
             "owner": "tremorlabs",
             "repo": "tremor",
-            "stars": 3748,
+            "stars": 3752,
             "topics": [
               "components",
               "dashboard",
@@ -3297,7 +3318,7 @@
             "open_issues": 1,
             "owner": "codedthemes",
             "repo": "uiable",
-            "stars": 158,
+            "stars": 159,
             "topics": [
               "base-ui",
               "components",
@@ -3368,7 +3389,7 @@
             "open_issues": 4,
             "owner": "domidex01",
             "repo": "tour-kit",
-            "stars": 73,
+            "stars": 74,
             "topics": [
               "accessibility",
               "headless-ui",
@@ -3479,7 +3500,7 @@
             "id": 1120527267,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T11:04:31Z",
+            "last_commit": "2026-12-01T06:28:15Z",
             "open_issues": 0,
             "owner": "LGLabGreg",
             "repo": "dashboardblocks",
@@ -3516,7 +3537,7 @@
             "open_issues": 10,
             "owner": "openstatusHQ",
             "repo": "data-table-filters",
-            "stars": 2290,
+            "stars": 2291,
             "topics": [
               "cmdk",
               "data-table",
@@ -3567,7 +3588,7 @@
             "open_issues": 2,
             "owner": "shadcnspace",
             "repo": "shadcnspace",
-            "stars": 859,
+            "stars": 865,
             "topics": [
               "base-ui",
               "component",
@@ -3639,7 +3660,7 @@
             "open_issues": 0,
             "owner": "Alan-donk",
             "repo": "tree-ui",
-            "stars": 1,
+            "stars": 2,
             "topics": [
               "accessibility",
               "component-library",
@@ -4375,10 +4396,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-08-24T02:55:34Z",
-            "open_issues": 42,
+            "open_issues": 43,
             "owner": "al1abb",
             "repo": "invoify",
-            "stars": 6395,
+            "stars": 6398,
             "topics": [
               "invoice-app",
               "invoice-generator",
@@ -4734,10 +4755,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-30T07:03:24Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "marmelab",
             "repo": "atomic-crm",
-            "stars": 1468,
+            "stars": 1471,
             "topics": [
               "crm",
               "react",
@@ -4767,7 +4788,7 @@
             "open_issues": 74,
             "owner": "pingcap",
             "repo": "autoflow",
-            "stars": 2988,
+            "stars": 2989,
             "topics": [
               "chatbot",
               "cot",
@@ -4797,7 +4818,7 @@
             "open_issues": 2,
             "owner": "lramos33",
             "repo": "big-calendar",
-            "stars": 1074,
+            "stars": 1073,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:25.832Z"
@@ -4818,7 +4839,7 @@
             "open_issues": 14,
             "owner": "mehrabmp",
             "repo": "cut-it",
-            "stars": 270,
+            "stars": 269,
             "topics": [
               "app-router",
               "drizzle-orm",
@@ -4869,7 +4890,7 @@
             "id": 957727147,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-30T11:38:34Z",
+            "last_commit": "2026-12-01T14:41:13Z",
             "open_issues": 0,
             "owner": "leancodebox",
             "repo": "GooseForum",
@@ -4899,7 +4920,7 @@
             "id": 569390915,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T02:34:46Z",
+            "last_commit": "2026-12-01T20:15:12Z",
             "open_issues": 12,
             "owner": "rajput-hemant",
             "repo": "infinitunes",
@@ -4940,11 +4961,11 @@
             "id": 804067963,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T05:30:16Z",
-            "open_issues": 36,
+            "last_commit": "2026-12-01T03:17:17Z",
+            "open_issues": 37,
             "owner": "Gsync",
             "repo": "jobsync",
-            "stars": 1566,
+            "stars": 1568,
             "topics": [
               "ai-agent",
               "ai-resume-analyzer",
@@ -5111,7 +5132,7 @@
             "open_issues": 24,
             "owner": "memfreeme",
             "repo": "memfree",
-            "stars": 1513,
+            "stars": 1514,
             "topics": [
               "ai",
               "ai-search",
@@ -5198,7 +5219,7 @@
             "open_issues": 0,
             "owner": "arseneHuot",
             "repo": "openhive",
-            "stars": 71,
+            "stars": 70,
             "topics": []
           },
           "first_seen": "2026-08-28T15:37:25.832Z"
@@ -5285,11 +5306,11 @@
             "id": 1189028253,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T12:34:37Z",
+            "last_commit": "2026-12-01T21:43:14Z",
             "open_issues": 6,
             "owner": "fclairamb",
             "repo": "solidping",
-            "stars": 71,
+            "stars": 75,
             "topics": [
               "alerting",
               "devops",
@@ -5380,7 +5401,7 @@
             "open_issues": 0,
             "owner": "dryor",
             "repo": "translate-app",
-            "stars": 112,
+            "stars": 113,
             "topics": [
               "ai",
               "translate",
@@ -5424,8 +5445,8 @@
             "id": 1142309893,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T23:18:40Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-30T23:13:48Z",
+            "open_issues": 28,
             "owner": "BradGroux",
             "repo": "veritas-kanban",
             "stars": 852,
@@ -5493,8 +5514,8 @@
             "id": 1467808298,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-30T13:09:59Z",
-            "open_issues": 41,
+            "last_commit": "2026-12-01T21:24:59Z",
+            "open_issues": 57,
             "owner": "goetzrobin",
             "repo": "spartan",
             "stars": 0,
@@ -5514,11 +5535,11 @@
             "id": 739432236,
             "language": "Dart",
             "license": "MIT",
-            "last_commit": "2026-11-24T09:14:44Z",
+            "last_commit": "2026-12-01T09:44:04Z",
             "open_issues": 51,
             "owner": "nank1ro",
             "repo": "flutter-shadcn-ui",
-            "stars": 2855,
+            "stars": 2857,
             "topics": [
               "flutter",
               "shadcn",
@@ -5541,11 +5562,11 @@
             "id": 866037479,
             "language": "templ",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:32:39Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T08:22:54Z",
+            "open_issues": 0,
             "owner": "axadrn",
             "repo": "shadcn-templ",
-            "stars": 1809,
+            "stars": 1811,
             "topics": [
               "design-system",
               "go",
@@ -5693,7 +5714,7 @@
             "open_issues": 10,
             "owner": "jolbol1",
             "repo": "jolly-ui",
-            "stars": 1117,
+            "stars": 1118,
             "topics": [
               "components",
               "react",
@@ -5748,7 +5769,7 @@
             "open_issues": 17,
             "owner": "founded-labs",
             "repo": "react-native-reusables",
-            "stars": 8745,
+            "stars": 8746,
             "topics": [
               "expo",
               "radix-ui",
@@ -5888,7 +5909,7 @@
             "open_issues": 98,
             "owner": "huntabyte",
             "repo": "shadcn-svelte",
-            "stars": 9270,
+            "stars": 9273,
             "topics": [
               "bits-ui",
               "shadcn-svelte",
@@ -5944,10 +5965,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-28T07:14:01Z",
-            "open_issues": 157,
+            "open_issues": 159,
             "owner": "unovue",
             "repo": "shadcn-vue",
-            "stars": 10868,
+            "stars": 10869,
             "topics": [
               "accessible",
               "component-library",
@@ -5981,7 +6002,7 @@
             "id": 1390395708,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T10:11:24Z",
+            "last_commit": "2026-12-01T20:00:18Z",
             "open_issues": 4,
             "owner": "7ovr",
             "repo": "shadcn-next-starter",
@@ -6263,7 +6284,7 @@
             "open_issues": 4,
             "owner": "supermemoryai",
             "repo": "cloudflare-saas-stack",
-            "stars": 3756,
+            "stars": 3757,
             "topics": [
               "cloudflare",
               "cloudflare-saas-stack"
@@ -6517,7 +6538,7 @@
             "open_issues": 11,
             "owner": "LuanRoger",
             "repo": "electron-shadcn",
-            "stars": 801,
+            "stars": 800,
             "topics": [
               "biomejs",
               "electron",
@@ -6597,8 +6618,8 @@
             "id": 1342236826,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-30T07:57:19Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-01T16:08:15Z",
+            "open_issues": 7,
             "owner": "yile2020",
             "repo": "fastapi-react-admin",
             "stars": 263,
@@ -6879,7 +6900,7 @@
             "open_issues": 3,
             "owner": "arhamkhnz",
             "repo": "next-shadcn-admin-dashboard",
-            "stars": 3347,
+            "stars": 3357,
             "topics": [
               "admin-dashboard",
               "admin-dashboard-ui",
@@ -6911,7 +6932,7 @@
             "open_issues": 6,
             "owner": "Kiranism",
             "repo": "next-shadcn-dashboard-starter",
-            "stars": 7334,
+            "stars": 7337,
             "topics": [
               "admin-dashboard",
               "admin-template",
@@ -7015,7 +7036,7 @@
             "open_issues": 3,
             "owner": "ChangoMan",
             "repo": "nextjs-mdx-blog",
-            "stars": 430,
+            "stars": 429,
             "topics": [
               "mdx",
               "nextjs",
@@ -7079,11 +7100,11 @@
             "id": 897268988,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T14:14:20Z",
-            "open_issues": 215,
+            "last_commit": "2026-12-01T11:08:07Z",
+            "open_issues": 213,
             "owner": "thesysdev",
             "repo": "openui",
-            "stars": 15613,
+            "stars": 15737,
             "topics": [
               "ag-ui",
               "agent",
@@ -7321,7 +7342,7 @@
             "open_issues": 1,
             "owner": "abderrahimghazali",
             "repo": "shadcn-fintech",
-            "stars": 108,
+            "stars": 109,
             "topics": [
               "dashboard",
               "finance",
@@ -7354,7 +7375,7 @@
             "open_issues": 7,
             "owner": "leoMirandaa",
             "repo": "shadcn-landing-page",
-            "stars": 1987,
+            "stars": 1986,
             "topics": [
               "darkmode",
               "react",
@@ -7431,7 +7452,7 @@
             "open_issues": 5,
             "owner": "NaveenDA",
             "repo": "shadcn-nextjs-dashboard",
-            "stars": 112,
+            "stars": 114,
             "topics": [
               "admin-panel",
               "dashboard",
@@ -7568,7 +7589,7 @@
             "id": 1380485309,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T20:53:44Z",
+            "last_commit": "2026-12-01T20:47:33Z",
             "open_issues": 4,
             "owner": "7ovr",
             "repo": "shadcn-vite-starter",
@@ -7646,7 +7667,7 @@
             "open_issues": 0,
             "owner": "shadcndashboard",
             "repo": "shadcndashboard",
-            "stars": 543,
+            "stars": 544,
             "topics": [
               "admin",
               "admin-dashboard",
@@ -7866,7 +7887,7 @@
             "open_issues": 215,
             "owner": "shadcn-ui",
             "repo": "taxonomy",
-            "stars": 19286,
+            "stars": 19284,
             "topics": [
               "nextauthjs",
               "nextjs",
@@ -8025,7 +8046,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T14:18:25.164Z",
+    "last_updated": "2026-12-01T21:53:15.500Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to shadcn/ui.",
@@ -8034,10 +8055,10 @@
       "language": "TypeScript",
       "license": "MIT",
       "last_commit": "2026-11-30T03:15:39Z",
-      "open_issues": 58,
+      "open_issues": 60,
       "owner": "birobirobiro",
       "repo": "awesome-shadcn-ui",
-      "stars": 20891,
+      "stars": 20898,
       "topics": [
         "awesome",
         "awesome-list",
